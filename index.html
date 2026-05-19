@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Customer relationship management">
+    <title>CRM System - MyApp44</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Trebuchet MS', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            flex: 1;
+        }
+        header {
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+            color: white;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+        }
+        h1 { font-size: 2.5em; margin-bottom: 10px; }
+        .tagline { font-size: 1.2em; opacity: 0.95; }
+        .badge {
+            display: inline-block;
+            background: #00f2fe;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 25px;
+            margin: 5px;
+            font-size: 0.9em;
+            font-weight: 600;
+        }
+        .features {
+            margin: 30px 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        .feature {
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 4px solid #4facfe;
+            transition: transform 0.3s;
+        }
+        .feature:hover { transform: translateY(-5px); }
+        .feature strong { color: #4facfe; display: block; margin-bottom: 8px; }
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+        .stat {
+            text-align: center;
+            padding: 15px;
+            min-width: 120px;
+        }
+        .stat-value { font-size: 2em; font-weight: bold; color: #4facfe; }
+        .stat-label { color: #636e72; font-size: 0.9em; }
+        footer {
+            margin-top: 40px;
+            padding: 20px;
+            text-align: center;
+            color: #636e72;
+            border-top: 2px solid #f0f0f0;
+        }
+        @media (max-width: 768px) {
+            h1 { font-size: 1.8em; }
+            .features { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🤝 CRM System</h1>
+            <p class="tagline">Customer relationship management</p>
+        </header>
+        
+        <div>
+            <span class="badge">v1.4.4</span>
+            <span class="badge">ID: TEY5MWOO</span>
+            <span class="badge">Build: 5528</span>
+        </div>
+        
+        <div class="features">
+            <div class="feature"><strong>✓</strong> Payment Gateway</div><div class="feature"><strong>✓</strong> Inventory Management</div><div class="feature"><strong>✓</strong> Order Tracking</div><div class="feature"><strong>✓</strong> Customer Reviews</div>
+        </div>
+        
+        <div class="stats">
+            <div class="stat">
+                <div class="stat-value">346+</div>
+                <div class="stat-label">Users</div>
+            </div>
+            <div class="stat">
+                <div class="stat-value">519</div>
+                <div class="stat-label">Downloads</div>
+            </div>
+            <div class="stat">
+                <div class="stat-value">276</div>
+                <div class="stat-label">Stars</div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>&copy; 2026 MyApp44. All rights reserved.</p>
+            <p style="margin-top: 10px; font-size: 0.85em;">Built with ❤️ by dilshodsattar26-arch</p>
+            <p style="margin-top: 5px; font-size: 0.8em; color: #b2bec3;">#TEY5MWOO</p>
+        </footer>
+    </div>
+</body>
+</html>
